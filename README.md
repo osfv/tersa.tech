@@ -27,4 +27,6 @@ Exceptions:
 
 - The Geist and Geist Mono fonts in `assets/fonts/` belong to The Geist Project Authors and ship under the SIL Open Font License 1.1. See `assets/fonts/OFL.txt`.
 - The platform logos in `assets/icons/` belong to their owners. The Windows and PowerShell files come from the BraveDebloater repository. The Apple and Linux files come from [Simple Icons](https://simpleicons.org), which publishes its files under CC0 1.0.
+- `assets/icons/openssf.svg` is the OpenSSF icon, unmodified, from the [OpenSSF artwork repository](https://github.com/ossf/artwork) under the Apache License 2.0. See `assets/icons/openssf-LICENSE.txt`. The Linux Foundation owns the OpenSSF trademarks.
+- `assets/icons/star.svg` comes from [Phosphor Icons](https://phosphoricons.com) under the MIT License. The file carries its copyright notice.
 - Each tool has its own license in its own repository. [BraveDebloater](https://github.com/osfv/BraveDebloater) uses the MIT License, which covers that tool only and not this site.

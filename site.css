@@ -30,6 +30,7 @@
   --mute: oklch(78% 0 0);
   --dim: oklch(65% 0 0);
   --line: oklch(30% 0 0);
+  --star: #ffd60a;
   --pad: clamp(20px, 4vw, 56px);
   --max: 1440px;
   --gutter: max(var(--pad), calc((100% - var(--max)) / 2 + var(--pad)));
@@ -444,6 +445,18 @@ h1 > span { display: block; }
 
 .stat-label { color: var(--dim); }
 
+/* The one colour on the site: a filled star beside the star count. */
+.star {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.5em;
+  margin-left: 0.14em;
+  background: var(--star);
+  vertical-align: 0.11em;
+  -webkit-mask: url("/assets/icons/star.svg") center / contain no-repeat;
+  mask: url("/assets/icons/star.svg") center / contain no-repeat;
+}
+
 .facts {
   display: grid;
   gap: 6px;
@@ -600,6 +613,19 @@ h1 > span { display: block; }
 
 .ico-mark::before { inset: 11%; }
 
+/* Honk, the OpenSSF goose, beside the Scorecard score. The artwork is drawn for light ground,
+   so it stands on a tile of its own. */
+.honk {
+  display: inline-block;
+  width: auto;
+  height: 0.78em;
+  margin-left: 0.16em;
+  padding: 0.05em 0.07em;
+  border-radius: 0.1em;
+  background: var(--ink);
+  vertical-align: -0.04em;
+}
+
 .studio-foot {
   grid-column: 1 / -1;
   display: flex;
@@ -638,15 +664,6 @@ h1 > span { display: block; }
   justify-content: space-between;
   gap: 14px 28px;
 }
-
-.foot-home,
-.foot-home:hover {
-  color: var(--mute);
-  background: none;
-  text-decoration: none;
-}
-
-.foot-home:hover { color: var(--ink); }
 
 .foot-links {
   display: flex;
@@ -873,13 +890,22 @@ h1 > span { display: block; }
   html.js .pitch:not(.in) .cut::after { transform: scaleX(0); }
 
   /* The logos pop into the line one after another. */
-  html.js .ico {
+  html.js .ico,
+  html.js .honk {
     transition: transform 620ms cubic-bezier(0.34, 1.56, 0.64, 1) calc(var(--i) * 90ms + 260ms), opacity 300ms ease calc(var(--i) * 90ms + 260ms);
   }
 
-  html.js .reveal:not(.in) .ico {
+  html.js .reveal:not(.in) .ico,
+  html.js .reveal:not(.in) .honk {
     opacity: 0;
     transform: scale(0.4);
+  }
+
+  html.js .star { transition: transform 900ms cubic-bezier(0.34, 1.56, 0.64, 1) 620ms, opacity 300ms ease 620ms; }
+
+  html.js .reveal:not(.in) .star {
+    opacity: 0;
+    transform: scale(0.2) rotate(-72deg);
   }
 
   /* The dry run prints itself, one of its 26 lines at a time. */
@@ -1032,7 +1058,10 @@ h1 > span { display: block; }
 
   .work { padding: 72px var(--gutter) 72px; }
 
+  .stat-num { font-size: clamp(48px, 14vw, 64px); }
+
   .stats {
+    align-items: start;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px 20px;
     margin: 56px 0 44px;
