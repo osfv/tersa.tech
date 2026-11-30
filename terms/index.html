@@ -12,79 +12,109 @@
   <link rel="preload" href="/assets/fonts/geist-sans-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/assets/fonts/geist-sans-500.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/site.css" />
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header>
+  <header class="site-head">
     <a class="brand" href="/">
       <img src="/assets/tersa-mark-white.png" width="22" height="22" alt="" />
       <span class="wordmark">Tersa</span>
     </a>
-    <nav>
+    <nav class="site-nav" aria-label="Primary">
       <a href="/#work">Work</a>
+      <a href="/#studio">About</a>
       <a href="https://github.com/osfv" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </header>
 
   <main class="doc" id="main">
-    <h1>Terms</h1>
-    <p class="doc-date mono">Effective October 16, 2026</p>
+    <div class="doc-head">
+      <h1 data-text="Terms"><span>Terms</span></h1>
+      <p class="doc-date mono rise" style="--d:450">Effective November 30, 2026</p>
 
-    <p class="doc-lede">These terms cover tersa.tech and the tools Tersa publishes. Vince ("we"), a private individual in Hungary, runs both for free as a non-commercial project. Please read them before you use the site or a tool.</p>
+      <p class="doc-lede rise" style="--d:560">These terms cover tersa.tech and the tools Tersa publishes. Vince ("we"), a private individual in Hungary, runs both for free as a non-commercial project. Please read them before you use the site or a tool.</p>
+    </div>
 
-    <h2>Licenses</h2>
-    <p>Each tool ships with its own open-source license, and that license sets out how you can use, copy and change it. BraveDebloater uses the <a href="https://github.com/osfv/BraveDebloater/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>, which carries its own warranty disclaimer and liability limit. If these terms and a tool's license disagree, the license wins for that tool.</p>
+    <div class="doc-grid rise" style="--d:680">
+      <nav class="toc" aria-label="On this page">
+        <ol>
+          <li><a href="#licenses">Licenses</a></li>
+          <li><a href="#no-warranty">No warranty</a></li>
+          <li><a href="#limitation-of-liability">Limitation of liability</a></li>
+          <li><a href="#consumer-rights">Consumer rights</a></li>
+          <li><a href="#governing-law">Governing law</a></li>
+          <li><a href="#trademarks">Trademarks</a></li>
+          <li><a href="#copyright">Copyright</a></li>
+          <li><a href="#copyright-complaints">Copyright complaints</a></li>
+          <li><a href="#accessibility">Accessibility</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="#changes">Changes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </nav>
 
-    <h2>No warranty</h2>
-    <p><strong>To the extent the law allows, we provide the site and the tools as is and as available, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement.</strong></p>
-    <p>Our tools change settings on your computer. Read the preview before you apply anything, and keep the backup the tool writes.</p>
+      <div class="doc-body">
+        <h2 id="licenses">Licenses</h2>
+        <p>Each tool ships with its own open-source license, and that license sets out how you can use, copy and change it. BraveDebloater uses the <a href="https://github.com/osfv/BraveDebloater/blob/main/LICENSE" target="_blank" rel="noopener">MIT License</a>, which carries its own warranty disclaimer and liability limit. If these terms and a tool's license disagree, the license wins for that tool.</p>
 
-    <h2>Limitation of liability</h2>
-    <p><strong>To the extent the law allows, Vince and Tersa's contributors are not liable for any damages arising from your use of, or inability to use, the site or the tools. That includes lost data, lost profits and changes to your browser or system settings.</strong></p>
-    <p>Nothing in these terms limits liability for damage caused intentionally, for harm to life, body or health, or for anything else the law doesn't let us limit.</p>
+        <h2 id="no-warranty">No warranty</h2>
+        <p><strong>To the extent the law allows, we provide the site and the tools as is and as available, without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement.</strong></p>
+        <p>Our tools change settings on your computer. Read the preview before you apply anything, and keep the backup the tool writes.</p>
 
-    <h2>Consumer rights</h2>
-    <p>If you use the site or a tool as a consumer, these terms don't take away any right that the mandatory law of your country gives you.</p>
+        <h2 id="limitation-of-liability">Limitation of liability</h2>
+        <p><strong>To the extent the law allows, Vince and Tersa's contributors are not liable for any damages arising from your use of, or inability to use, the site or the tools. That includes lost data, lost profits and changes to your browser or system settings.</strong></p>
+        <p>Nothing in these terms limits liability for damage caused intentionally, for harm to life, body or health, or for anything else the law doesn't let us limit.</p>
 
-    <h2>Governing law</h2>
-    <p>Hungarian law governs these terms, and Hungarian courts decide disputes about them, except where mandatory law says otherwise.</p>
+        <h2 id="consumer-rights">Consumer rights</h2>
+        <p>If you use the site or a tool as a consumer, these terms don't take away any right that the mandatory law of your country gives you.</p>
 
-    <h2>Trademarks</h2>
-    <p>Brave Software, Inc. owns the Brave trademark. Tersa and BraveDebloater have no affiliation with Brave Software, and Brave Software doesn't sponsor or endorse them. We use the name Brave only to tell you which browser the tool works with.</p>
-    <p>Microsoft owns the Windows and PowerShell trademarks, Apple owns macOS, Linus Torvalds owns the Linux trademark and Anthropic owns Claude. GitHub, X and Product Hunt belong to their respective owners.</p>
+        <h2 id="governing-law">Governing law</h2>
+        <p>Hungarian law governs these terms, and Hungarian courts decide disputes about them, except where mandatory law says otherwise.</p>
 
-    <h2>Copyright</h2>
-    <p>&copy; 2026 Vince. We own the text, design, code and Tersa mark on this site, and we don't license them for reuse. Each tool's license, such as BraveDebloater's MIT License, covers that tool's code only.</p>
-    <p>The Geist Project Authors publish the Geist and Geist Mono fonts used here under the <a href="/assets/fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
+        <h2 id="trademarks">Trademarks</h2>
+        <p>Brave Software, Inc. owns the Brave trademark. Tersa and BraveDebloater have no affiliation with Brave Software, and Brave Software doesn't sponsor or endorse them. We use the name Brave only to tell you which browser the tool works with.</p>
+        <p>Microsoft owns the Windows and PowerShell trademarks, Apple owns macOS, Linus Torvalds owns the Linux trademark and Anthropic owns Claude. The Linux Foundation owns the OpenSSF and OpenSSF Scorecard trademarks. GitHub, X and Product Hunt belong to their respective owners. The platform logos on the home page belong to their owners too, and we show them only to say what BraveDebloater runs on.</p>
 
-    <h2>Copyright complaints</h2>
-    <p>tersa.tech doesn't host content from users. If you believe something on this site infringes your copyright, email <a href="mailto:iqad@tersa.tech">iqad@tersa.tech</a> with the work, where it appears here and how to reach you. For our repositories on GitHub, use <a href="https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy" target="_blank" rel="noopener">GitHub's DMCA process</a>.</p>
+        <h2 id="copyright">Copyright</h2>
+        <p>&copy; 2026 Vince. We own the text, design, code and Tersa mark on this site, and we don't license them for reuse. Each tool's license, such as BraveDebloater's MIT License, covers that tool's code only.</p>
+        <p>The Geist Project Authors publish the Geist and Geist Mono fonts used here under the <a href="/assets/fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
 
-    <h2>Accessibility</h2>
-    <p>We aim for <a href="https://www.w3.org/TR/WCAG21/" target="_blank" rel="noopener">WCAG 2.1 Level AA</a>: text alternatives for images, full keyboard access, visible focus, readable contrast and respect for your reduced-motion setting. If something on the site blocks you, email <a href="mailto:iqad@tersa.tech">iqad@tersa.tech</a> with the page and what went wrong.</p>
+        <h2 id="copyright-complaints">Copyright complaints</h2>
+        <p>tersa.tech doesn't host content from users. If you believe something on this site infringes your copyright, email <a href="mailto:iqad@tersa.tech">iqad@tersa.tech</a> with the work, where it appears here and how to reach you. For our repositories on GitHub, use <a href="https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy" target="_blank" rel="noopener">GitHub's DMCA process</a>.</p>
 
-    <h2>Privacy</h2>
-    <p>Our <a href="/privacy/">privacy policy</a> explains what we collect and what we do with it.</p>
+        <h2 id="accessibility">Accessibility</h2>
+        <p>We aim for <a href="https://www.w3.org/TR/WCAG21/" target="_blank" rel="noopener">WCAG 2.1 Level AA</a>: text alternatives for images, full keyboard access, visible focus, readable contrast and respect for your reduced-motion setting. If something on the site blocks you, email <a href="mailto:iqad@tersa.tech">iqad@tersa.tech</a> with the page and what went wrong.</p>
 
-    <h2>Changes</h2>
-    <p>We may update these terms. When we do, we change the date at the top, and the site's public <a href="https://github.com/osfv/tersa.tech/commits/main" target="_blank" rel="noopener">commit history</a> keeps every earlier version. A change applies from its new date.</p>
+        <h2 id="privacy">Privacy</h2>
+        <p>Our <a href="/privacy/">privacy policy</a> explains what we collect and what we do with it.</p>
 
-    <h2>Contact</h2>
-    <p>Send questions about these terms to <a href="mailto:iqad@tersa.tech">iqad@tersa.tech</a>. The <a href="/imprint/">imprint</a> lists our details.</p>
+        <h2 id="changes">Changes</h2>
+        <p>We may update these terms. When we do, we change the date at the top, and the site's public <a href="https://github.com/osfv/tersa.tech/commits/main" target="_blank" rel="noopener">commit history</a> keeps every earlier version. A change applies from its new date.</p>
+
+        <h2 id="contact">Contact</h2>
+        <p>Send questions about these terms to <a href="mailto:iqad@tersa.tech">iqad@tersa.tech</a>. The <a href="/imprint/">imprint</a> lists our details.</p>
+      </div>
+    </div>
   </main>
 
-  <footer>
-    <a class="foot-home mono" href="/">tersa.tech</a>
-    <div class="foot-links">
-      <a href="https://github.com/osfv" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://x.com/oxcipity" target="_blank" rel="noopener">X</a>
-      <a href="https://iqad.me" target="_blank" rel="noopener">iqad.me</a>
-      <a href="mailto:iqad@tersa.tech">Email</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/terms/" aria-current="page">Terms</a>
-      <a href="/imprint/">Imprint</a>
+  <footer class="site-foot">
+    <div class="foot-row">
+      <a class="foot-home mono" href="/">tersa.tech</a>
+      <div class="foot-links">
+        <a href="https://github.com/osfv" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/oxcipity" target="_blank" rel="noopener">X</a>
+        <a href="https://iqad.me" target="_blank" rel="noopener">iqad.me</a>
+        <a href="mailto:iqad@tersa.tech">Email</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/" aria-current="page">Terms</a>
+        <a href="/imprint/">Imprint</a>
+      </div>
     </div>
+    <p class="foot-legal">&copy; 2026 Vince. BraveDebloater is an independent tool. Brave Software, Inc. doesn't sponsor or endorse it.</p>
   </footer>
+
+  <script src="/site.js" defer onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>

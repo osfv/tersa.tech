@@ -1,8 +1,23 @@
 # tersa.tech
 
-Source for [tersa.tech](https://tersa.tech), the website for Tersa's open-source tools. GitHub Pages serves it as plain HTML, CSS and JavaScript with no build step.
+Source for [tersa.tech](https://tersa.tech), the website for Tersa's open-source tools. GitHub Pages serves it as plain HTML, CSS and JavaScript. The one build step copies the files and fills in two numbers.
 
-`.github/workflows/pages.yml` publishes the site on every push to `main` and every third day. Each run copies the BraveDebloater star count from the GitHub API into the `<span data-stars>` in `index.html`, and its OpenSSF Scorecard score from api.scorecard.dev into `<span data-scorecard>`. The numbers committed there are the fallback if an API call fails. GitHub pauses scheduled workflows after 60 days without a commit, so push something or re-enable the workflow under Actions if the count stops moving.
+`.github/workflows/pages.yml` publishes the site on every push to `main` and once a day. Each run calls `.github/scripts/build.mjs`, which copies the site into `_site/` and fetches two things: the BraveDebloater star count from the GitHub API, and its OpenSSF Scorecard score and scoring date from api.scorecard.dev.
+
+`index.html` holds neither number. The `data-stars`, `data-scorecard` and `data-scorecard-date` elements sit empty and hidden in the source, and the build fills them in and shows them. If an API call fails, the build reuses the value tersa.tech already shows. If it can't read that either, the fact stays hidden. A visitor's browser calls neither API.
+
+GitHub pauses scheduled workflows after 60 days without a commit, so push something or re-enable the workflow under Actions if the numbers stop moving.
+
+## Preview
+
+You need Node 18 or newer.
+
+```
+node .github/scripts/build.mjs
+python -m http.server 8000 --directory _site
+```
+
+Then open http://localhost:8000. You can serve the repository root instead, but the star count and score stay hidden there.
 
 ## License
 
@@ -11,4 +26,5 @@ This repository is not open source. © 2026 Vince. All rights reserved. That cov
 Exceptions:
 
 - The Geist and Geist Mono fonts in `assets/fonts/` belong to The Geist Project Authors and ship under the SIL Open Font License 1.1. See `assets/fonts/OFL.txt`.
+- The platform logos in `assets/icons/` belong to their owners. The Windows and PowerShell files come from the BraveDebloater repository. The Apple and Linux files come from [Simple Icons](https://simpleicons.org), which publishes its files under CC0 1.0.
 - Each tool has its own license in its own repository. [BraveDebloater](https://github.com/osfv/BraveDebloater) uses the MIT License, which covers that tool only and not this site.
